@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0e0e0e;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.conr1 {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 40px 0;
+}
+
+.lol1 {
+  width: 300px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.lol2 {
+  width: 100px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+#results {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+.card {
+  width: 200px;
+  background-color: #181818;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card__title {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.card__img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card__info {
+  margin-top: 5px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card__rating {
+  margin-top: 8px;
+  font-size: 16px;
+  text-align: center;
+  color: gold;
+}
+
+.conr2 {
+  width: 60%;
+  margin: auto;
+}
